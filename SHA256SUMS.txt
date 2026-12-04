@@ -1,1 +1,1 @@
-d42c552407a056c6a1656bf1e9c309caefc83694ebe246d074ad2a9a7525a318  TapeVaultX-v0.3.0-beta-win-x64.zip
+62c29177cec158c68810e68d18f2cc55b63344669e6d48421feca4aad294ab19  TapeVaultX-v0.7.0-beta-win-x64.zip
