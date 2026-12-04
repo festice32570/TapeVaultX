@@ -7,6 +7,16 @@ An experimental offline password vault that uses recorded stereo audio as a pers
 
 **BETA: Not security audited. Use dummy account information only, not real or important passwords. Keep separate encrypted backups.**
 
+## Download
+
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.3.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)
+
+**[Download for Windows 11 x64 — v0.3.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)**
+
+Approx. 390 KiB, portable ZIP. Beta: use dummy data only.
+
+[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.3.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/SHA256SUMS.txt)
+
 ## Requirements and media
 - Windows 11 x64, usable TPM 2.0, [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 - Stereo audio input/output, a recorder and player, audio cables and a recordable medium.
