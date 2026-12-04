@@ -7,6 +7,16 @@
 
 **测试版：尚未进行独立安全审计。请仅使用虚拟账户数据，不要保存真实或重要密码，并单独保管加密备份。**
 
+## 下载
+
+[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.3.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)
+
+**[下载 Windows 11 x64 版 — v0.3.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)**
+
+约 390 KiB，ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
+
+[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.3.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/SHA256SUMS.txt)
+
 ## 系统与设备
 - Windows 11 x64、可用的 TPM 2.0、[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)。
 - 立体声音频输入输出、录音设备、播放器、连接线和可录制媒体。
