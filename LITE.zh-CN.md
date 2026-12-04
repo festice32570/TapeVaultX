@@ -4,6 +4,16 @@
 
 [完整版主页](README.zh-CN.md) | [日本語](LITE.md) | [English](LITE.en.md)
 
+## 这款软件是做什么的？
+
+**它可以像在磁带上写信一样，将文字保存在磁带中。**
+不录音乐，而是将文字转换成声音进行录制，再播放磁带，就能在电脑上恢复原文。
+在 Windows Vista 及以上系统中，还可以设置口令（至少16个字符的密码）对录音进行加密。Windows XP 不支持加密。
+
+Lite 版将文字本身保存在磁带上。如果想用磁带作为钥匙打开电脑里的保险箱，请选择[完整版](README.zh-CN.md)。
+
+注意：录音可以被复制。本软件是未经安全审计的测试版，请仅使用测试文字，不要存储真实秘密。
+
 [![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
 **[下载 Lite ZIP](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)** · [发布说明](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.1-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/LITE-SHA256SUMS.txt)
