@@ -4,6 +4,16 @@
 
 [通常版・メインページ](README.md) | [English](LITE.en.md) | [简体中文](LITE.zh-CN.md)
 
+## これは何をするソフトですか？
+
+**カセットテープに手紙を書くように、文章を保存するソフトです。**
+音楽の代わりに文章を音に変えて録音し、再生するとPCで元の文章に戻せます。
+Windows Vista以降では、合言葉（16文字以上のパスワード）を設定して暗号化することもできます。XPでは暗号化できません。
+
+Lite版は文章そのものをテープに保存する専用ソフトです。カセットを鍵にしてPC内の金庫を開ける機能は[通常版](README.md)にあります。
+
+※ 録音のコピーは可能です。未監査のベータ版のため、実際の秘密情報ではなくテスト用の文章でお試しください。
+
 [![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
 **[Lite版 ZIPダウンロード](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)** · [リリースノート](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.1-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/LITE-SHA256SUMS.txt)
