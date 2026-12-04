@@ -1,5 +1,7 @@
 # TapeVaultX — Magnetic Key Security System
 
+[第三者ライセンス・ソースコード入手先](THIRD-PARTY-LICENSES.md)
+
 **ふぇすちんLaboratory | Windows 11 | v0.8.0-beta (Preview 08)**
 
 カセットテープを音声による暗号鍵として利用する、オフライン型パスワード管理ソフトの実験版です。カセットウォークマンの再生音をPCに入力し、個人専用の鍵を復元します。SONY WM-2および初代ウォークマン TPS-L2で実機動作を確認しています（開発者による動作確認）。
