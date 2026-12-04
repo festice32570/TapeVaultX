@@ -4,6 +4,16 @@
 
 [Main edition](README.en.md) | [日本語](LITE.md) | [简体中文](LITE.zh-CN.md)
 
+## What does this software do?
+
+**It lets you store text on a cassette, like writing a letter on tape.**
+Instead of music, record your text as sound, then play it back into your PC to recover the original message.
+On Windows Vista and later, you can also encrypt the recording with a passphrase (a password of at least 16 characters). Windows XP does not support encryption.
+
+Lite stores the text itself on tape. If you want to use a cassette as a key to unlock a safe on your PC, choose the [Full edition](README.en.md).
+
+Note: Audio recordings can be copied. This is an unaudited beta; use dummy text, not real secrets.
+
 [![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
 **[Download Lite ZIP](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)** · [Release notes](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.1-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/LITE-SHA256SUMS.txt)
