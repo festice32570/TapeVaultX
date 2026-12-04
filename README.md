@@ -8,6 +8,16 @@
 
 [English](README.en.md) | [简体中文](README.zh-CN.md)
 
+## ダウンロード
+
+[![Windows 11 x64 版をダウンロード](https://img.shields.io/badge/Download-v0.3.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)
+
+**[Windows 11 x64 版をダウンロード — v0.3.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)**
+
+約390KB・ZIP形式・インストール不要。ベータ版のためテストデータでお試しください。
+
+[リリース詳細](https://github.com/festice32570/TapeVaultX/releases/tag/v0.3.0-beta) · [SHA-256チェックサム](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/SHA256SUMS.txt)
+
 ## 対応媒体と言語
 
 日本語・English・简体中文に対応。画面の「Language / 言語 / 语言」から選択でき、適用後にアプリが再起動します。
