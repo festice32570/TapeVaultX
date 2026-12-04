@@ -1,5 +1,5 @@
 # TapeVaultX — 磁性密钥安全系统
-ふぇすちんLaboratory | Windows 11 x64 | v0.7.0-beta (Preview 07)
+ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
 
 [日本語](README.md) | [English](README.en.md)
 
@@ -9,36 +9,28 @@
 
 ## 下载
 
-[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.7.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)
+[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
 
-**[下载 Windows 11 x64 版 — v0.7.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)**
+**[下载 Windows 11 x64 版 — v0.8.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)**
 
 ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
 
-[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
+[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/SHA256SUMS.txt)
 
-### TapeVaultX Lite — Windows 98–10 轻量版
+### TapeVaultX Lite — Windows XP 及以上轻量版
 
-[![下载 Lite](https://img.shields.io/badge/Download_Lite-v0.1.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)
+**[Lite 专用说明及下载](LITE.zh-CN.md)**
 
-**[TapeVaultX Lite v0.1.0-beta（Windows x86 ZIP）](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)**
+[![下载 Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
 
-专用于磁带直接文字录制和读取的轻量版。面向 Windows 98 / SE、ME、2000、XP、Vista、7、8 / 8.1、10，使用同一 56 KiB 原生32位 EXE，无需 .NET、TPM 或额外运行库。也已在 Windows 11 上验证启动。
+仅用于直接记录的单个原生32位 EXE。开发者已验证 XP 和 7。Windows 98 等旧系统可能运行，但不在支持范围内。加密和解密需要 Vista 及以上系统。
 
-| 系统 | 测试状态 |
-|---|---|
-| Windows 98 SE、XP | 虚拟机启动及自检通过 |
-| Windows 11 | 启动及自检通过 |
-| Windows 98 初版、ME、2000、Vista、7、8 / 8.1、10 | 目标系统，尚未测试 |
-| Windows 95 | 不在本次目标范围，尚未测试 |
 
-与完整版未加密直接记录格式的双向合成音频测试通过。实际录放、物理磁带和低内存环境测试尚未完成。**不支持加密或密码库认证，请勿记录敏感信息。**
+## Preview 08 更新
 
-兼容性验证尚不完整，欢迎在 [Issues](https://github.com/festice32570/TapeVaultX/issues) 反馈成功或失败的测试结果，并注明系统、CPU、内存、音频设备及故障现象。
+开发者已确认完整版与轻量版正常运行。输入和输出可独立选择 WASAPI 或 WinMM。自动使用 WASAPI；兼容模式使用 Windows 默认设备。新增声音设置快捷入口、立体声提示、音频诊断及方式保存。完整版的加密、TPM 认证和记录格式保持不变。
 
-[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.1.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/LITE-SHA256SUMS.txt)
-
-## 两种模式（Preview 07）
+## 两种模式（Preview 08）
 
 | | 密码库认证（电脑存储） | 直接记录（音频介质存储） |
 |---|---|---|
