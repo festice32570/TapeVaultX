@@ -7,6 +7,18 @@ An experimental offline password vault that uses recorded stereo audio as a pers
 
 **BETA: Not security audited. Use dummy account information only, not real or important passwords. Keep separate encrypted backups.**
 
+## Full or Lite — which should I choose?
+
+| Full edition | [Lite edition](LITE.en.md) |
+|---|---|
+| **Use a cassette as a key to unlock a password vault on your PC.** Also supports direct text recording. | **Record and read text directly on tape.** A lightweight recorder only. |
+| Windows 11 (64-bit) | Windows XP and later (32-bit EXE) |
+| Japanese, English, Simplified Chinese | Japanese, English |
+
+**Choose Full for a password vault, or Lite if you only want to store text on tape.**
+
+The Full vault requires TPM 2.0. Lite needs no TPM; XP supports unencrypted recordings only (encryption/decryption requires Vista or later).
+
 ## Download
 
 [![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
