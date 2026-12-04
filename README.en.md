@@ -3,7 +3,7 @@ Festice Laboratory | Windows 11 x64 | v0.3.0-beta (Preview 03)
 
 [日本語](README.md) | [简体中文](README.zh-CN.md)
 
-An experimental offline password vault that uses recorded stereo audio as a personal cryptographic key. The developer successfully unlocked a vault using a Sony WM-2 cassette player.
+An experimental offline password vault that uses recorded stereo audio as a personal cryptographic key. The developer successfully unlocked a vault using a Sony WM-2 cassette player and also verified operation on the original Walkman, Sony TPS-L2.
 
 **BETA: Not security audited. Use dummy account information only, not real or important passwords. Keep separate encrypted backups.**
 
@@ -20,7 +20,7 @@ Approx. 390 KiB, portable ZIP. Beta: use dummy data only.
 ## Requirements and media
 - Windows 11 x64, usable TPM 2.0, [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 - Stereo audio input/output, a recorder and player, audio cables and a recordable medium.
-- Cassette: verified on Sony WM-2. MD (MiniDisc): possible in principle, not yet tested; start with SP stereo because ATRAC compression may affect decoding. DAT: possible in principle, not yet tested; use stereo PCM at 44.1/48 kHz.
+- Cassette: verified on Sony WM-2 and TPS-L2 (the original Walkman). MD (MiniDisc): possible in principle, not yet tested; start with SP stereo because ATRAC compression may affect decoding. DAT: possible in principle, not yet tested; use stereo PCM at 44.1/48 kHz.
 - CD-R or other offline storage for emergency recovery.
 
 Download the ZIP from Releases, verify its SHA-256, extract all files and run TapeVaultX.exe. The executable is unsigned. Administrator privileges are normally unnecessary. Select Japanese, English or Simplified Chinese from **Language / 言語 / 语言**. Applying the language restarts the application and locks the vault.
