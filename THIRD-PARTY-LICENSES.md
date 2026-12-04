@@ -8,7 +8,7 @@ Build: 2026-11-27. The matching upstream binary snapshot SHA-256 is dc49e26e536a
 The full license is included in the release ZIP as OPEN-WATCOM-LICENSE.txt. Use, reproduction, modification or distribution of the Covered Code constitutes acceptance of its license. If you do not accept all its terms, do not use the Covered Code in any manner. These terms apply to the Open Watcom Covered Code, not independently developed TapeVaultX code.
 
 Argon2 reference 20190702: CC0-1.0 selected (including the upstream CC0 BLAKE2 code); core.c has a compiler-compatibility modification. https://github.com/P-H-C/phc-winner-argon2/releases/tag/20190702 . See ARGON2-LICENSE.txt in the ZIP.
-BearSSL 0.6: MIT, Thomas Pornin. https://bearssl.org/ . See BEARSSL-LICENSE.txt in the ZIP.
+BearSSL 0.6: MIT, Copyright (c) 2016 and 2017 Thomas Pornin. https://bearssl.org/ . See BEARSSL-LICENSE.txt in the ZIP.
 
 ## TapeVaultX full (v0.8.0-beta)
 NAudio 2.2.1 and its Core, Wasapi, Asio, Midi, WinForms and WinMM packages: MIT. Copyright 2020 Mark Heath; NuGet metadata: c Mark Heath 2023. https://github.com/naudio/NAudio
