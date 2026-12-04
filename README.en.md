@@ -1,5 +1,5 @@
 # TapeVaultX — Magnetic Key Security System
-Festice Laboratory | Windows 11 x64 | v0.7.0-beta (Preview 07)
+ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
 
 [日本語](README.md) | [简体中文](README.zh-CN.md)
 
@@ -9,36 +9,28 @@ An experimental offline password vault that uses recorded stereo audio as a pers
 
 ## Download
 
-[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.7.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
 
-**[Download for Windows 11 x64 — v0.7.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)**
+**[Download for Windows 11 x64 — v0.8.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)**
 
 Portable ZIP. Beta: use dummy data only.
 
-[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
+[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/SHA256SUMS.txt)
 
-### TapeVaultX Lite — Windows 98–10
+### TapeVaultX Lite — Windows XP and later
 
-[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.1.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)
+**[Lite documentation and downloads](LITE.en.md)**
 
-**[TapeVaultX Lite v0.1.0-beta (Windows x86 ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)**
+[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
 
-A lightweight direct text recorder for cassette tapes. One 56 KiB native 32-bit EXE targets Windows 98 / SE, ME, 2000, XP, Vista, 7, 8 / 8.1 and 10. No .NET, TPM or additional runtime. Also tested on Windows 11.
+Single native 32-bit EXE for direct recording only. Developer-confirmed operation on XP and 7. Windows 98-era systems may work but are not supported targets. Encryption/decryption requires Vista or later.
 
-| OS | Test status |
-|---|---|
-| Windows 98 SE, XP | GUI and self-tests passed in VMs |
-| Windows 11 | GUI and self-tests passed |
-| Windows 98 first edition, ME, 2000, Vista, 7, 8 / 8.1, 10 | Targeted, not yet tested |
-| Windows 95 | Outside this release's target, untested |
 
-Synthetic audio tests passed in both directions with the full edition's unencrypted direct recording format. Actual audio I/O, physical tape and low-memory tests remain incomplete. **No encryption or vault authentication. Do not record sensitive information.**
+## Preview 08 changes
 
-Compatibility testing is incomplete; please share successful and unsuccessful tests in [Issues](https://github.com/festice32570/TapeVaultX/issues), including OS, CPU, RAM, audio devices and symptoms.
+The developer confirmed operation of both editions. Input and output can independently select WASAPI or WinMM. Auto uses WASAPI; compatibility mode uses Windows defaults. Added sound settings shortcut, stereo-only notice, audio diagnostics and persisted backend settings. The full edition retains its existing encryption, TPM authentication and recording formats.
 
-[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.1.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/LITE-SHA256SUMS.txt)
-
-## Two modes (Preview 07)
+## Two modes (Preview 08)
 
 | | Vault authentication (PC storage) | Direct recording (audio storage) |
 |---|---|---|
