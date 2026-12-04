@@ -40,8 +40,22 @@ ZIP形式・インストール不要。ベータ版のためテストデータ�
 
 [![Lite版ダウンロード](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-直接記録専用の単一32bit EXE。XP・7は対応対象（新版の再試験は未実施）。Windows 98系などは動作する可能性がありますが保証対象外です。Vista以降では暗号化・復号に対応します。
+直接記録専用の単一32bit EXE。XP・7は対応対象で、新版の起動・画面表示を確認済みです。Windows 98系などは動作する可能性がありますが保証対象外です。Vista以降では暗号化・復号に対応します。
 
+
+## 動作画面（参考画像）
+
+**Windows 11 — 通常版（TapeVaultX）**
+
+<img src="screenshots/windows-11-full.png" alt="Windows 11 — TapeVaultX 通常版" width="850">
+
+**Lite版（TapeVaultX Lite）**
+
+| Windows XP | Windows 7 | Windows 98（起動のみ確認） |
+|---|---|---|
+| <img src="screenshots/windows-xp-lite.png" alt="Windows XP — Lite版" width="260"> | <img src="screenshots/windows-7-lite.png" alt="Windows 7 — Lite版" width="260"> | <img src="screenshots/windows-98-lite.png" alt="Windows 98 — Lite版・起動のみ" width="260"> |
+
+> **Windows 98について：** 起動と画面表示のみ確認しています。録音・読み出し・照合・その他の機能は未検証です。Windows 98は正式な対応対象ではなく、正常に動作しない可能性があります。
 
 ## 主な機能
 

@@ -39,8 +39,22 @@ ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
 
 [![下载 Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-仅用于直接记录的单个原生32位 EXE。XP 和 7 为目标系统，本构建尚待复测。Windows 98 等旧系统可能运行，但不在支持范围内。加密和解密需要 Vista 及以上系统。
+仅用于直接记录的单个原生32位 EXE。XP 和 7 为目标系统，本构建已确认启动及界面显示。Windows 98 等旧系统可能运行，但不在支持范围内。加密和解密需要 Vista 及以上系统。
 
+
+## 运行截图
+
+**Windows 11 — TapeVaultX 完整版**
+
+<img src="screenshots/windows-11-full.png" alt="Windows 11 — TapeVaultX 完整版" width="850">
+
+**TapeVaultX Lite 轻量版**
+
+| Windows XP | Windows 7 | Windows 98（仅确认启动） |
+|---|---|---|
+| <img src="screenshots/windows-xp-lite.png" alt="Windows XP — 轻量版" width="260"> | <img src="screenshots/windows-7-lite.png" alt="Windows 7 — 轻量版" width="260"> | <img src="screenshots/windows-98-lite.png" alt="Windows 98 — 仅确认启动" width="260"> |
+
+> **关于 Windows 98：** 仅确认程序启动及界面显示。录制、读取、校验及其他功能尚未验证。Windows 98 不属于正式支持的目标系统，软件可能无法正常运行。
 
 ## 主要功能
 

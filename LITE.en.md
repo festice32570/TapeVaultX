@@ -14,14 +14,14 @@ Lite records, reads and verifies text directly on audio media. A single native 3
 
 | OS | Audio backend | Encryption/decryption | Test status |
 |---|---|---|---|
-| XP | WinMM, default devices | No | Target; new build not retested |
+| XP | WinMM, default devices | No | Startup/UI confirmed for this build |
 | Vista | WASAPI / WinMM | Yes | Target, not physically verified |
-| 7 | WASAPI / WinMM | Yes | Target; new build not retested |
+| 7 | WASAPI / WinMM | Yes | Startup/UI confirmed for this build |
 | 8 / 8.1 / 10 | WASAPI / WinMM | Yes | Target, individually unverified |
 | 11 | WASAPI / WinMM | Yes | New build self-tests passed; GUI/audio retest pending |
 | 98 / 98 SE / Me / 2000 | WinMM | No | Outside supported targets; may work, not guaranteed |
 
-Windows 98/Me/2000 are unverified and not supported targets. Windows 95 is outside the target.
+Windows 98 startup/UI only has been confirmed; recording, reading, verification and other functions are untested. Windows 98/Me/2000 are not supported targets. Windows 95 is outside the target.
 
 ## Audio settings and use
 
@@ -45,3 +45,6 @@ Compiled binaries and documentation only; Open Watcom, Argon2 and BearSSL licens
 
 
 Open Licenses / Source to view license and corresponding source information. [Third-party licenses](THIRD-PARTY-LICENSES.md)
+
+
+[Screenshots by OS](README.en.md#screenshots)

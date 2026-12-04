@@ -39,8 +39,22 @@ Portable ZIP. Beta: use dummy data only.
 
 [![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-Single native 32-bit EXE for direct recording only. XP and 7 are target systems; this build awaits retesting. Windows 98-era systems may work but are not supported targets. Encryption/decryption requires Vista or later.
+Single native 32-bit EXE for direct recording only. XP and 7 are target systems; startup and UI display have been confirmed for this build. Windows 98-era systems may work but are not supported targets. Encryption/decryption requires Vista or later.
 
+
+## Screenshots
+
+**Windows 11 — TapeVaultX (Full edition)**
+
+<img src="screenshots/windows-11-full.png" alt="Windows 11 — TapeVaultX full edition" width="850">
+
+**TapeVaultX Lite**
+
+| Windows XP | Windows 7 | Windows 98 (startup only) |
+|---|---|---|
+| <img src="screenshots/windows-xp-lite.png" alt="Windows XP — Lite" width="260"> | <img src="screenshots/windows-7-lite.png" alt="Windows 7 — Lite" width="260"> | <img src="screenshots/windows-98-lite.png" alt="Windows 98 — Lite startup only" width="260"> |
+
+> **Windows 98:** Only startup and UI display have been confirmed. Recording, reading, verification and other functions remain untested. Windows 98 is not an officially supported target, and the software may not work correctly.
 
 ## Features
 
