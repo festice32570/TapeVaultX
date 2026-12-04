@@ -1,5 +1,5 @@
 # TapeVaultX — 磁性密钥安全系统
-ふぇすちんLaboratory | Windows 11 x64 | v0.3.0-beta (Preview 03)
+ふぇすちんLaboratory | Windows 11 x64 | v0.7.0-beta (Preview 07)
 
 [日本語](README.md) | [English](README.en.md)
 
@@ -9,16 +9,43 @@
 
 ## 下载
 
-[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.3.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)
+[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.7.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)
 
-**[下载 Windows 11 x64 版 — v0.3.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)**
+**[下载 Windows 11 x64 版 — v0.7.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)**
 
-约 390 KiB，ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
+ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
 
-[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.3.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/SHA256SUMS.txt)
+[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
+
+## 两种模式（Preview 07）
+
+| | 密码库认证（电脑存储） | 直接记录（音频介质存储） |
+|---|---|---|
+| 存储内容 | 电脑内的加密密码库，磁带仅记录音频密钥 | 文字本身录制成音频 |
+| 密码 | 必须输入主密码 | 可选专用密码（至少16字符） |
+| TPM 2.0 | 普通解锁需要 | 不使用 |
+| CD 恢复 | 支持 | 不支持 |
+
+切换至直接记录选项卡时会锁定普通密码库。两种模式使用不同的信号格式。
+
+### 直接写入和读取
+
+1. 选择「直接记录」选项卡并点击「直接写入」，无需创建或解锁密码库。
+2. 选择磁带标称时长（双面），按分、秒设置实际可用录音时间。默认保留约三分之一单面时长：C-30 为10分钟、C-46 为15分钟、C-60 为20分钟、C-90 为30分钟、C-120 为40分钟。MD/DAT 可自定义。设置应短于实际剩余录音时间。
+3. 输入文字，查看 UTF-8 字节数、容量及包含校准、等待和余量的预计录音时长。超出容量时无法继续。
+4. 选择有密码（推荐）或无密码。前者需设置至少16字符的专用密码；后者**不加密**。
+5. 准备录音设备，在倒计时期间开始录音。完整录制校准信号（默认60秒）和所有数据块。注意避免覆盖已有录音。
+6. 停止录音、返回起点并播放验证。确认全部数据验证成功后再使用。
+7. 点击「直接读取」，设置最长读取时间（分钟），从起点播放。收齐数据块后自动结束，无需等待超时。程序自动识别是否加密，仅加密录音要求专用密码。通过显示复选框查看文字。
+
+实际录音时长随文字容量变化，而非占满所选时间。每个数据块重复录制三次，读取时去除重复。默认设置下，C-60 使用20分钟的估算容量为10,633 UTF-8 字节（约10,633个ASCII字符，或约3,544个常见汉字）。实际效果取决于设备。
+
+**重要：** 密码保护使用 AES-256-GCM 和 Argon2id。无密码录音仅有校验和，不提供加密或恶意篡改防护，任何获得录音的人都能读取。直接记录不绑定 TPM，录音可复制，也可能遭受离线密码猜测。忘记密码或数据块无法恢复时，不能使用 CD 恢复。请仅使用虚拟文字测试。
+
+开发者报告直接记录实机测试成功。并非所有介质、时长及保护方式组合均已实测。自动测试确认旧版普通认证音频与校准信号逐字节一致，并通过密码库解锁、恢复、重新生成密钥、多块解码、旧直接记录读取及密码模式识别测试。
 
 ## 系统与设备
-- Windows 11 x64、可用的 TPM 2.0、[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)。
+- Windows 11 x64（仅密码库认证需要 TPM 2.0）、[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)。
 - 立体声音频输入输出、录音设备、播放器、连接线和可录制媒体。
 - 磁带：已使用 Sony WM-2 和初代 Walkman TPS-L2 验证。MD（MiniDisc）：原理上可用，尚未实测，建议先使用 SP 立体声模式；ATRAC 有损压缩可能影响解码。DAT：原理上可用，尚未实测，建议使用 44.1/48 kHz 立体声 PCM。
 - 用于紧急恢复的 CD-R 或其他离线存储介质。
@@ -29,7 +56,7 @@
 1. 将电脑立体声输出连接到录音设备 LINE IN。播放时将播放器耳机输出或 LINE OUT 连接到电脑物理立体声输入。关闭环回和单声道混合，在程序中选择输入输出设备。
 2. 使用「测试信号」调整录音设备自身的录音电平。该信号不包含秘密密钥。避免过载，磁带录音建议关闭自动电平和降噪。OUT 显示生成信号的数字电平，不代表录音设备的实测值。
 3. 使用「输入电平监测」检查播放左右声道，将 IN L/R 峰值调整至绿色框 -18 至 -6 dBFS。超过 -3 dBFS 为警告，CLIP 表示需要降低音量。取消监测后返回录音起点。
-4. 点击「新建密码库」，设置 .tpv 密码库及 .tvr 恢复令牌保存位置，并设置两个不同的至少 16 字符的主密码和紧急恢复密码。
+4. 在「密码库认证」选项卡点击「新建密码库」，设置 .tpv 密码库及 .tvr 恢复令牌保存位置，并设置两个不同的至少 16 字符的主密码和紧急恢复密码。
 5. 准备录音，在倒计时期间启动录音。完整录制校准信号（默认 60 秒）及其后的约 10.4 秒秘密密钥数据。密钥信号期间不要调整电平。
 6. 停止录音并返回起点，连接播放器，按 PLAY 提示播放，在校准信号期间调整输入电平。验证成功后将创建并解锁密码库。
 7. 点击「添加」，输入服务、用户 ID、密码和备注。修改时自动加密保存。锁定状态下无法添加及编辑。
@@ -57,6 +84,6 @@
 录制的音频可以被复制。软件不提供直接 WAV/MP3 导入，并拒绝部分已知虚拟设备，但无法完全证明物理介质来源或防止重放。TPM 不验证音频来源。同一电脑上的恶意软件可能窃取密钥或已解密数据。内存、页面文件和剪贴板历史可能残留敏感信息。本软件不能替代在线服务的多因素认证或通行密钥。
 
 ## 反馈与分发
-请在 Issues 中报告录音机、播放器、音频接口型号、Windows 版本及故障现象。切勿上传密钥录音、.tpv/.tvr 文件、密码或个人信息。
+请在 Issues 中报告录音机、播放器、音频接口型号、Windows 版本及故障现象。切勿上传密钥或直接记录音频、.tpv/.tvr 文件、密码或个人信息。
 
 闭源二进制分发。第三方许可证见 THIRD-PARTY-NOTICES.txt。独立开发，与 Sony、Yamaha 无关联。
