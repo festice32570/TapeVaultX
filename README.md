@@ -18,6 +18,27 @@ ZIP形式・インストール不要。ベータ版のためテストデータ�
 
 [リリース詳細](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256チェックサム](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
 
+### TapeVaultX Lite — Windows 98～10向け軽量版
+
+[![Lite版ダウンロード](https://img.shields.io/badge/Download_Lite-v0.1.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)
+
+**[TapeVaultX Lite v0.1.0-beta（Windows x86・ZIP）](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)**
+
+カセットへの文章の直接書き込み・読み出しに特化した簡易版です。Windows 98 / SE、ME、2000、XP、Vista、7、8 / 8.1、10を想定した共通32bit EXE（56 KiB）。.NET・TPM・追加ランタイム不要。Windows 11でも起動確認済みです。
+
+| OS | 検証状況 |
+|---|---|
+| Windows 98 SE、XP | 仮想環境で起動・自己診断成功 |
+| Windows 11 | 起動・自己診断成功 |
+| Windows 98初版、ME、2000、Vista、7、8 / 8.1、10 | 想定対象・未検証 |
+| Windows 95 | 今回の対象外・未検証 |
+
+通常版の暗号化なし直接記録と合成音声で双方向互換性を確認しました。実際の録音・再生、低メモリ環境等の検証は未完了です。**暗号化や保管庫認証には対応しません。重要な情報は記録しないでください。**
+
+動作確認は完全ではありません。動作した場合も不具合があった場合も、ぜひ [Issues](https://github.com/festice32570/TapeVaultX/issues) でフィードバックをお願いします。OS、CPU、メモリ、音声機器、症状をお知らせください。
+
+[リリース詳細](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.1.0-beta) · [SHA-256チェックサム](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/LITE-SHA256SUMS.txt)
+
 ## 2つのモード（Preview 07）
 
 | | 保管庫認証（PC保存） | 直接記録（音声媒体保存） |
