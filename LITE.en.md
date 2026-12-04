@@ -1,27 +1,27 @@
 # TapeVaultX Lite — Direct audio recording
 
-**ふぇすちんLaboratory | Windows XP and later (x86) | v0.8.0-beta**
+**ふぇすちんLaboratory | Windows XP and later (x86) | v0.8.1-beta**
 
 [Main edition](README.en.md) | [日本語](LITE.md) | [简体中文](LITE.zh-CN.md)
 
-[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
+[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-**[Download Lite ZIP](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)** · [Release notes](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.0-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/LITE-SHA256SUMS.txt)
+**[Download Lite ZIP](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)** · [Release notes](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.1-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/LITE-SHA256SUMS.txt)
 
-Lite records, reads and verifies text directly on audio media. A single native 32-bit EXE (205 KiB), no .NET, TPM or additional runtime. Compatible with the full edition's v2 encrypted and v3 unencrypted direct recordings. PC vault, TPM authentication and CD recovery are not included.
+Lite records, reads and verifies text directly on audio media. A single native 32-bit EXE (206 KiB), no .NET, TPM or additional runtime. Compatible with the full edition's v2 encrypted and v3 unencrypted direct recordings. PC vault, TPM authentication and CD recovery are not included.
 
 ## Windows support
 
 | OS | Audio backend | Encryption/decryption | Test status |
 |---|---|---|---|
-| XP | WinMM, default devices | No | Developer confirmed |
+| XP | WinMM, default devices | No | Target; new build not retested |
 | Vista | WASAPI / WinMM | Yes | Target, not physically verified |
-| 7 | WASAPI / WinMM | Yes | Developer confirmed |
+| 7 | WASAPI / WinMM | Yes | Target; new build not retested |
 | 8 / 8.1 / 10 | WASAPI / WinMM | Yes | Target, individually unverified |
-| 11 | WASAPI / WinMM | Yes | GUI, self-tests and virtual cable roundtrip tested |
+| 11 | WASAPI / WinMM | Yes | New build self-tests passed; GUI/audio retest pending |
 | 98 / 98 SE / Me / 2000 | WinMM | No | Outside supported targets; may work, not guaranteed |
 
-An early Preview 01 passed startup and self-tests in a Windows 98 SE VM. The current version has not been verified on 98/Me/2000. Windows 95 is outside the target. Be aware of the end of security support for older Windows releases.
+Windows 98/Me/2000 are unverified and not supported targets. Windows 95 is outside the target.
 
 ## Audio settings and use
 
@@ -42,3 +42,6 @@ AES-256-GCM with Argon2id (64 MiB, 3 iterations, 2 lanes). Minimum 16-character 
 Report results at [Issues](https://github.com/festice32570/TapeVaultX/issues) with OS, device, backend and symptoms. Audio diagnostics exports audio-devices.txt; audio-log.txt contains operation results. WASAPITEST.BAT (Vista+) and SELFTEST.BAT (XP+) are included. Review device names before sharing logs.
 
 Compiled binaries and documentation only; Open Watcom, Argon2 and BearSSL license notices are included.
+
+
+Open Licenses / Source to view license and corresponding source information. [Third-party licenses](THIRD-PARTY-LICENSES.md)

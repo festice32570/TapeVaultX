@@ -1,29 +1,29 @@
 # TapeVaultX Lite — 音声媒体への直接記録
 
-**ふぇすちんLaboratory | Windows XP以降（x86） | v0.8.0-beta**
+**ふぇすちんLaboratory | Windows XP以降（x86） | v0.8.1-beta**
 
 [通常版・メインページ](README.md) | [English](LITE.en.md) | [简体中文](LITE.zh-CN.md)
 
-[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
+[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-**[Lite版 ZIPダウンロード](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)** · [リリースノート](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.0-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/LITE-SHA256SUMS.txt)
+**[Lite版 ZIPダウンロード](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)** · [リリースノート](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.8.1-beta) · [SHA-256](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/LITE-SHA256SUMS.txt)
 
 ## 概要
 
-カセットなどの音声媒体への文章の直接書き込み・読み出し・照合に特化した軽量版です。単一の32bitネイティブEXE（205 KiB）、追加ランタイム・.NET・TPM不要。通常版の直接記録形式（v2暗号化／v3非暗号化）と互換性を持たせています。PC保管庫・TPM認証・CD復旧は通常版専用です。
+カセットなどの音声媒体への文章の直接書き込み・読み出し・照合に特化した軽量版です。単一の32bitネイティブEXE（206 KiB）、追加ランタイム・.NET・TPM不要。通常版の直接記録形式（v2暗号化／v3非暗号化）と互換性を持たせています。PC保管庫・TPM認証・CD復旧は通常版専用です。
 
 ## 対応OS・検証状況
 
 | OS | 音声方式 | 暗号化・復号 | 検証状況 |
 |---|---|---|---|
-| XP | WinMM（既定機器） | 非対応 | 開発者による動作確認済み |
+| XP | WinMM（既定機器） | 非対応 | 対応対象・新版未再検証 |
 | Vista | WASAPI／WinMM | 対応 | 対象・未実機確認 |
-| 7 | WASAPI／WinMM | 対応 | 開発者による動作確認済み |
+| 7 | WASAPI／WinMM | 対応 | 対応対象・新版未再検証 |
 | 8／8.1／10 | WASAPI／WinMM | 対応 | 対象・個別未確認 |
-| 11 | WASAPI／WinMM | 対応 | 開発環境でGUI・自己試験・仮想ケーブル送受信確認 |
+| 11 | WASAPI／WinMM | 対応 | 新版の自己試験合格・GUIと音声は未再検証 |
 | 98／98 SE／Me／2000 | WinMM | 非対応 | 対象外。動く可能性はありますが保証しません |
 
-Windows 98 SEは旧Preview 01の仮想環境で起動・自己試験に成功しました。今回の版は98系・Me・2000で未検証です。95は対象外です。旧Windows自体のサポート終了にも注意してください。
+Windows 98系・Me・2000は未検証で保証対象外です。95は対象外です。旧Windows自体のサポート終了にも注意してください。
 
 ## 音声設定
 
@@ -54,3 +54,6 @@ AES-256-GCM、Argon2id（64 MiB、3反復、2レーン）。16文字以上のパ
 [Issues](https://github.com/festice32570/TapeVaultX/issues) にOS、使用機器、選択方式、症状を記載してください。音声診断から audio-devices.txt、処理ログ audio-log.txt を取得できます。WASAPITEST.BAT（Vista以降）、SELFTEST.BAT（XP以降）などを同梱しています。ログに含まれる機器名を確認してから共有してください。
 
 配布はコンパイル済みバイナリと説明書です。Open Watcom、Argon2、BearSSLのライセンス文書を同梱しています。
+
+
+メニューの Licenses / Source からライセンス・対応ソース入手先を確認できます。[第三者ライセンス](THIRD-PARTY-LICENSES.md)

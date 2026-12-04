@@ -1,7 +1,9 @@
 # TapeVaultX — 磁性密钥安全系统
 
+完整版 v0.8.1-beta 仅更新许可证文档，已验证的二进制文件保持不变。
+
 [第三方许可证与源代码获取方式](THIRD-PARTY-LICENSES.md)
-ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
+ふぇすちんLaboratory | Windows 11 x64 | v0.8.1-beta
 
 [日本語](README.md) | [English](README.en.md)
 
@@ -23,28 +25,28 @@
 
 ## 下载
 
-[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
+[![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.8.1--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)
 
-**[下载 Windows 11 x64 版 — v0.8.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)**
+**[下载 Windows 11 x64 版 — v0.8.1-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)**
 
 ZIP 便携版，无需安装。测试版，请仅使用虚拟数据。
 
-[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.0-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/SHA256SUMS.txt)
+[发布详情](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.1-beta) · [SHA-256 校验值](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/SHA256SUMS.txt)
 
 ### TapeVaultX Lite — Windows XP 及以上轻量版
 
 **[Lite 专用说明及下载](LITE.zh-CN.md)**
 
-[![下载 Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
+[![下载 Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-仅用于直接记录的单个原生32位 EXE。开发者已验证 XP 和 7。Windows 98 等旧系统可能运行，但不在支持范围内。加密和解密需要 Vista 及以上系统。
+仅用于直接记录的单个原生32位 EXE。XP 和 7 为目标系统，本构建尚待复测。Windows 98 等旧系统可能运行，但不在支持范围内。加密和解密需要 Vista 及以上系统。
 
 
-## Preview 08 更新
+## 主要功能
 
-开发者已确认完整版与轻量版正常运行。输入和输出可独立选择 WASAPI 或 WinMM。自动使用 WASAPI；兼容模式使用 Windows 默认设备。新增声音设置快捷入口、立体声提示、音频诊断及方式保存。完整版的加密、TPM 认证和记录格式保持不变。
+完整版保留已验证的二进制文件；轻量版新构建已通过 Windows 11 自检。输入和输出可独立选择 WASAPI 或 WinMM。自动使用 WASAPI；兼容模式使用 Windows 默认设备。新增声音设置快捷入口、立体声提示、音频诊断及方式保存。完整版的加密、TPM 认证和记录格式保持不变。
 
-## 两种模式（Preview 08）
+## 两种模式
 
 | | 密码库认证（电脑存储） | 直接记录（音频介质存储） |
 |---|---|---|

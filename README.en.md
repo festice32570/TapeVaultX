@@ -1,7 +1,9 @@
 # TapeVaultX — Magnetic Key Security System
 
+Full v0.8.1-beta is a documentation-only license update; tested binaries are unchanged.
+
 [Third-party licenses and source availability](THIRD-PARTY-LICENSES.md)
-ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
+ふぇすちんLaboratory | Windows 11 x64 | v0.8.1-beta
 
 [日本語](README.md) | [简体中文](README.zh-CN.md)
 
@@ -23,28 +25,28 @@ The Full vault requires TPM 2.0. Lite needs no TPM; XP supports unencrypted reco
 
 ## Download
 
-[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.8.1--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)
 
-**[Download for Windows 11 x64 — v0.8.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)**
+**[Download for Windows 11 x64 — v0.8.1-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)**
 
 Portable ZIP. Beta: use dummy data only.
 
-[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/SHA256SUMS.txt)
+[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.1-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/SHA256SUMS.txt)
 
 ### TapeVaultX Lite — Windows XP and later
 
 **[Lite documentation and downloads](LITE.en.md)**
 
-[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
+[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-Single native 32-bit EXE for direct recording only. Developer-confirmed operation on XP and 7. Windows 98-era systems may work but are not supported targets. Encryption/decryption requires Vista or later.
+Single native 32-bit EXE for direct recording only. XP and 7 are target systems; this build awaits retesting. Windows 98-era systems may work but are not supported targets. Encryption/decryption requires Vista or later.
 
 
-## Preview 08 changes
+## Features
 
-The developer confirmed operation of both editions. Input and output can independently select WASAPI or WinMM. Auto uses WASAPI; compatibility mode uses Windows defaults. Added sound settings shortcut, stereo-only notice, audio diagnostics and persisted backend settings. The full edition retains its existing encryption, TPM authentication and recording formats.
+The full edition retains the tested binaries; the new Lite build passed Windows 11 self-tests. Input and output can independently select WASAPI or WinMM. Auto uses WASAPI; compatibility mode uses Windows defaults. Added sound settings shortcut, stereo-only notice, audio diagnostics and persisted backend settings. The full edition retains its existing encryption, TPM authentication and recording formats.
 
-## Two modes (Preview 08)
+## Two modes
 
 | | Vault authentication (PC storage) | Direct recording (audio storage) |
 |---|---|---|

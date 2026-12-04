@@ -1,8 +1,10 @@
 # TapeVaultX — Magnetic Key Security System
 
+通常版 v0.8.1-beta はライセンス文書のみの更新です。動作確認済みの実行ファイルは変更していません。
+
 [第三者ライセンス・ソースコード入手先](THIRD-PARTY-LICENSES.md)
 
-**ふぇすちんLaboratory | Windows 11 | v0.8.0-beta (Preview 08)**
+**ふぇすちんLaboratory | Windows 11 | v0.8.1-beta**
 
 カセットテープを音声による暗号鍵として利用する、オフライン型パスワード管理ソフトの実験版です。カセットウォークマンの再生音をPCに入力し、個人専用の鍵を復元します。SONY WM-2および初代ウォークマン TPS-L2で実機動作を確認しています（開発者による動作確認）。
 
@@ -24,28 +26,28 @@
 
 ## ダウンロード
 
-[![Windows 11 x64 版をダウンロード](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
+[![Windows 11 x64 版をダウンロード](https://img.shields.io/badge/Download-v0.8.1--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)
 
-**[Windows 11 x64 版をダウンロード — v0.8.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)**
+**[Windows 11 x64 版をダウンロード — v0.8.1-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/TapeVaultX-v0.8.1-beta-win-x64.zip)**
 
 ZIP形式・インストール不要。ベータ版のためテストデータでお試しください。
 
-[リリース詳細](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.0-beta) · [SHA-256チェックサム](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/SHA256SUMS.txt)
+[リリース詳細](https://github.com/festice32570/TapeVaultX/releases/tag/v0.8.1-beta) · [SHA-256チェックサム](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.1-beta/SHA256SUMS.txt)
 
 ### TapeVaultX Lite — Windows XP以降向け軽量版
 
 **[Lite版の専用説明ページ・ダウンロードはこちら](LITE.md)**
 
-[![Lite版ダウンロード](https://img.shields.io/badge/Download_Lite-v0.8.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.0-beta/TapeVaultX-Lite-v0.8.0-beta-win-x86.zip)
+[![Lite版ダウンロード](https://img.shields.io/badge/Download_Lite-v0.8.1--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.8.1-beta/TapeVaultX-Lite-v0.8.1-beta-win-x86.zip)
 
-直接記録専用の単一32bit EXE。XP・7で動作確認済み。Windows 98系などは動作する可能性がありますが保証対象外です。Vista以降では暗号化・復号に対応します。
+直接記録専用の単一32bit EXE。XP・7は対応対象（新版の再試験は未実施）。Windows 98系などは動作する可能性がありますが保証対象外です。Vista以降では暗号化・復号に対応します。
 
 
-## Preview 08の更新内容
+## 主な機能
 
-通常版・Lite版とも開発者による動作確認済みです。入力と出力で独立してWASAPI／WinMMを選択できます。自動選択はWASAPI、互換モードはWindowsの既定デバイスを使用します。サウンド設定へのショートカット、ステレオ必須の注意書き、音声診断ログ、方式の保存を追加しました。通常版の暗号化・TPM認証・音声記録形式は従来どおりです。
+通常版は動作確認済みバイナリを使用し、Lite版の新版はWindows 11で自己試験に合格しています。入力と出力で独立してWASAPI／WinMMを選択できます。自動選択はWASAPI、互換モードはWindowsの既定デバイスを使用します。サウンド設定へのショートカット、ステレオ必須の注意書き、音声診断ログ、方式の保存を追加しました。通常版の暗号化・TPM認証・音声記録形式は従来どおりです。
 
-## 2つのモード（Preview 08）
+## 2つのモード
 
 | | 保管庫認証（PC保存） | 直接記録（音声媒体保存） |
 |---|---|---|
