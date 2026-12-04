@@ -1,5 +1,5 @@
 # TapeVaultX — Magnetic Key Security System
-Festice Laboratory | Windows 11 x64 | v0.3.0-beta (Preview 03)
+Festice Laboratory | Windows 11 x64 | v0.7.0-beta (Preview 07)
 
 [日本語](README.md) | [简体中文](README.zh-CN.md)
 
@@ -9,16 +9,43 @@ An experimental offline password vault that uses recorded stereo audio as a pers
 
 ## Download
 
-[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.3.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-v0.7.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)
 
-**[Download for Windows 11 x64 — v0.3.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/TapeVaultX-v0.3.0-beta-win-x64.zip)**
+**[Download for Windows 11 x64 — v0.7.0-beta (ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/TapeVaultX-v0.7.0-beta-win-x64.zip)**
 
-Approx. 390 KiB, portable ZIP. Beta: use dummy data only.
+Portable ZIP. Beta: use dummy data only.
 
-[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.3.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.3.0-beta/SHA256SUMS.txt)
+[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
+
+## Two modes (Preview 07)
+
+| | Vault authentication (PC storage) | Direct recording (audio storage) |
+|---|---|---|
+| Stored data | Encrypted PC vault; only the audio key on tape | Text itself recorded as audio |
+| Password | Master password required | Optional dedicated password (16+ characters) |
+| TPM 2.0 | Required for normal unlock | Not used |
+| CD recovery | Supported | Not supported |
+
+Switching to the Direct recording tab locks the normal vault. Normal authentication and direct recordings use distinct signal formats.
+
+### Direct write and read
+
+1. Select the **Direct recording** tab and **Direct write**. No vault needs to be created or unlocked.
+2. Choose nominal tape length (both sides) and usable recording time in minutes and seconds. Defaults reserve about one third of a side: C-30 10 min, C-46 15 min, C-60 20 min, C-90 30 min, C-120 40 min. Custom is available for MD/DAT. Set the limit below the actual remaining time.
+3. Enter text and check the UTF-8 byte count, capacity and estimated recording time, including calibration, delay and reserve. Over-capacity input cannot proceed.
+4. Select password protection (recommended) or no password. Protected recordings require a dedicated password of at least 16 characters; unprotected recordings are **not encrypted**.
+5. Prepare the recorder and start during the countdown. Record the calibration signal (60 seconds by default) and all data blocks. Avoid overwriting existing recordings.
+6. Stop, rewind and play back to verify the entire recording. Do not rely on unverified recordings.
+7. Select **Direct read**, set a maximum reading duration in minutes and play from the start. Reading finishes automatically when all blocks are received, regardless of the timeout. Protection mode is detected automatically; only encrypted recordings ask for a password. Reveal the text using the display checkbox.
+
+Recording duration depends on text size, not the full selected time. Each block is recorded three times; duplicates are discarded during reading. With default settings, C-60 at 20 minutes has an estimated capacity of 10,633 UTF-8 bytes (10,633 ASCII characters, or about 3,544 typical three-byte characters). Actual results depend on the equipment.
+
+**Important:** Password protection uses AES-256-GCM and Argon2id. Unprotected recordings use a checksum only, not encryption or malicious-tamper protection; anyone with the recording can read it. Direct recordings are not TPM-bound and can be copied or subjected to offline guessing. Lost passwords or unrecoverable blocks cannot be restored through CD recovery. Use dummy text only.
+
+The developer reported a successful physical direct-recording test. Not all media, durations and protection-mode combinations have been physically tested. Automated checks passed for legacy normal audio/calibration byte identity, vault unlock/recovery/reissue, multi-block decoding, legacy direct reading and optional password detection.
 
 ## Requirements and media
-- Windows 11 x64, usable TPM 2.0, [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
+- Windows 11 x64 (usable TPM 2.0 for vault authentication only), [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
 - Stereo audio input/output, a recorder and player, audio cables and a recordable medium.
 - Cassette: verified on Sony WM-2 and TPS-L2 (the original Walkman). MD (MiniDisc): possible in principle, not yet tested; start with SP stereo because ATRAC compression may affect decoding. DAT: possible in principle, not yet tested; use stereo PCM at 44.1/48 kHz.
 - CD-R or other offline storage for emergency recovery.
@@ -29,7 +56,7 @@ Download the ZIP from Releases, verify its SHA-256, extract all files and run Ta
 1. Connect PC stereo output to the recorder LINE IN. For playback, connect the player headphone/LINE OUT to a physical stereo input. Disable loopback and mono mixing. Choose input and output devices in the app.
 2. Use **Test signal** to adjust the recorder's own level meter. This signal has no secret key. Avoid clipping. For cassette, disable automatic level/noise reduction if possible. OUT shows generated digital levels, not the external recorder's actual level.
 3. Use **Input monitor** to check both playback channels. Adjust IN L/R into the green target range of -18 to -6 dBFS peak. Above -3 dBFS is a warning; CLIP means reduce volume. Cancel monitoring and return to the start.
-4. Click **New vault**, choose new .tpv vault and .tvr recovery token paths, then set distinct master and emergency recovery passwords of at least 16 characters each.
+4. On the **Vault authentication** tab, click **New vault**, choose new .tpv vault and .tvr recovery token paths, then set distinct master and emergency recovery passwords of at least 16 characters each.
 5. Prepare your recorder. Start recording during the countdown. Record the entire calibration signal (60 seconds by default) and the following ~10.4 seconds of secret key data. Do not adjust levels during key data.
 6. Stop recording and return to the start. Connect your player and follow the PLAY prompt. Adjust input during the calibration signal. Successful verification creates and unlocks the vault.
 7. Click **Add** to register service, user ID, password and notes. Changes are encrypted automatically. Add/Edit are disabled while locked.
@@ -56,6 +83,6 @@ Synthetic speed tests at 80–120% with periodic variation and noise passed; rea
 Recorded audio can be copied. The app has no direct WAV/MP3 import and rejects some known virtual devices, but cannot prove physical media origin or prevent replay. TPM does not authenticate the audio source. Malware on the same PC may steal keys or decrypted data. Memory, page files and clipboard history may retain sensitive information. Not a substitute for online MFA or passkeys. No independent security audit.
 
 ## Feedback and distribution
-Report player/recorder/interface models, Windows version and symptoms in Issues. Never share key recordings, .tpv/.tvr files, passwords or personal information.
+Report player/recorder/interface models, Windows version and symptoms in Issues. Never share key or direct recordings, .tpv/.tvr files, passwords or personal information.
 
 Closed-source binary distribution. Third-party licenses are in THIRD-PARTY-NOTICES.txt. Independent project, not affiliated with Sony or Yamaha.
