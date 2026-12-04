@@ -11,6 +11,27 @@ An experimental offline password vault that uses recorded stereo audio as a pers
 
 **BETA: Not security audited. Use dummy account information only, not real or important passwords. Keep separate encrypted backups.**
 
+## What does this software do?
+
+Simply put, **it turns a cassette tape into a safe key or a secret letter.**
+
+### ① Use a cassette as a safe key (Full edition only)
+
+Imagine a locked safe on your computer for storing passwords and other information.
+The contents stay on the PC, while one of the keys needed to open the safe is recorded on a cassette.
+Play the cassette to read the key, then enter your passphrase (a master password of at least 16 characters) on the registered PC to unlock the safe.
+
+**The cassette holds a key to the safe, not its contents.**
+
+### ② Store a secret letter on a cassette (Full and Lite)
+
+Instead of recording music, turn your typed text into sound and record it on tape.
+Play it back into your PC to recover the original text. You can also protect the recording with a passphrase (a password of at least 16 characters).
+
+**In this mode, the text itself is stored on the cassette.** Lite on Windows XP does not support passphrase encryption.
+
+Note: Audio recordings can be copied in either mode. This is an unaudited beta; use dummy text and account information, not real secrets.
+
 ## Full or Lite — which should I choose?
 
 | Full edition | [Lite edition](LITE.en.md) |
