@@ -1,4 +1,6 @@
 # TapeVaultX — Magnetic Key Security System
+
+[Third-party licenses and source availability](THIRD-PARTY-LICENSES.md)
 ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
 
 [日本語](README.md) | [简体中文](README.zh-CN.md)
