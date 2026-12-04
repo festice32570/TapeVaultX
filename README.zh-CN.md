@@ -7,6 +7,18 @@
 
 **测试版：尚未进行独立安全审计。请仅使用虚拟账户数据，不要保存真实或重要密码，并单独保管加密备份。**
 
+## 完整版还是 Lite 版？
+
+| 完整版 | [Lite 版](LITE.zh-CN.md) |
+|---|---|
+| **将磁带用作钥匙，解锁电脑内的密码库**，也可直接录制文字。 | **直接在磁带上录制和读取文字**的轻量版。 |
+| Windows 11（64位） | Windows XP 及以上（32位 EXE） |
+| 日语、英语、简体中文 | 日语、英语 |
+
+**需要密码库请选择完整版，只想将文字保存到磁带请选择 Lite 版。**
+
+完整版密码库认证需要 TPM 2.0。Lite 无需 TPM；XP 仅支持未加密记录（加密和解密需要 Vista 及以上）。
+
 ## 下载
 
 [![下载 Windows 11 x64 版](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
