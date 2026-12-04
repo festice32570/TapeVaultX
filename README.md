@@ -8,6 +8,18 @@
 
 [English](README.en.md) | [简体中文](README.zh-CN.md)
 
+## 通常版とLite版、どちらを選ぶ？
+
+| 通常版 | [Lite版](LITE.md) |
+|---|---|
+| カセットを**鍵にして、PC内のパスワード保管庫を開く**。文章をテープに直接記録することも可能。 | **文章をテープに直接記録・読み出しする**ための軽量版。 |
+| Windows 11（64bit） | Windows XP以降（32bit EXE） |
+| 日本語・英語・簡体中文 | 日本語・英語 |
+
+**保管庫を使いたいなら通常版、テープに文章を保存したいだけならLite版。**
+
+※ 通常版の保管庫認証にはTPM 2.0が必要。Lite版はTPM不要、XPでは暗号化なし（暗号化・復号はVista以降）。
+
 ## ダウンロード
 
 [![Windows 11 x64 版をダウンロード](https://img.shields.io/badge/Download-v0.8.0--beta-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/v0.8.0-beta/TapeVaultX-v0.8.0-beta-win-x64.zip)
