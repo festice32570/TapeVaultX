@@ -17,6 +17,27 @@ Portable ZIP. Beta: use dummy data only.
 
 [Release details](https://github.com/festice32570/TapeVaultX/releases/tag/v0.7.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/v0.7.0-beta/SHA256SUMS.txt)
 
+### TapeVaultX Lite — Windows 98–10
+
+[![Download Lite](https://img.shields.io/badge/Download_Lite-v0.1.0--beta-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)
+
+**[TapeVaultX Lite v0.1.0-beta (Windows x86 ZIP)](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/TapeVaultX-Lite-v0.1.0-beta-win-x86.zip)**
+
+A lightweight direct text recorder for cassette tapes. One 56 KiB native 32-bit EXE targets Windows 98 / SE, ME, 2000, XP, Vista, 7, 8 / 8.1 and 10. No .NET, TPM or additional runtime. Also tested on Windows 11.
+
+| OS | Test status |
+|---|---|
+| Windows 98 SE, XP | GUI and self-tests passed in VMs |
+| Windows 11 | GUI and self-tests passed |
+| Windows 98 first edition, ME, 2000, Vista, 7, 8 / 8.1, 10 | Targeted, not yet tested |
+| Windows 95 | Outside this release's target, untested |
+
+Synthetic audio tests passed in both directions with the full edition's unencrypted direct recording format. Actual audio I/O, physical tape and low-memory tests remain incomplete. **No encryption or vault authentication. Do not record sensitive information.**
+
+Compatibility testing is incomplete; please share successful and unsuccessful tests in [Issues](https://github.com/festice32570/TapeVaultX/issues), including OS, CPU, RAM, audio devices and symptoms.
+
+[Release details](https://github.com/festice32570/TapeVaultX/releases/tag/lite-v0.1.0-beta) · [SHA-256 checksum](https://github.com/festice32570/TapeVaultX/releases/download/lite-v0.1.0-beta/LITE-SHA256SUMS.txt)
+
 ## Two modes (Preview 07)
 
 | | Vault authentication (PC storage) | Direct recording (audio storage) |
