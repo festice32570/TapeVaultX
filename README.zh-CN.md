@@ -1,4 +1,6 @@
 # TapeVaultX — 磁性密钥安全系统
+
+[第三方许可证与源代码获取方式](THIRD-PARTY-LICENSES.md)
 ふぇすちんLaboratory | Windows 11 x64 | v0.8.0-beta (Preview 08)
 
 [日本語](README.md) | [English](README.en.md)
